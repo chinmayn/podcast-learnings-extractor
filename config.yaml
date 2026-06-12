@@ -1,0 +1,55 @@
+profile: general
+verbosity: standard
+rubric_version: v1
+thresholds:
+  rubric_pass: 8
+  minimum_cards: 3
+  max_model_calls: 12
+chunking:
+  chunk_tokens: 1800
+  overlap_pct: 5
+profiles:
+  general:
+    weights:
+      novelty: 1.0
+      specificity: 1.0
+      practicality: 1.0
+      expertise_depth: 1.0
+      evidence_strength: 1.0
+      memorability: 1.0
+  founder_operator:
+    weights:
+      novelty: 1.0
+      specificity: 1.0
+      practicality: 1.25
+      expertise_depth: 1.25
+      evidence_strength: 1.0
+      memorability: 1.0
+  product:
+    weights:
+      novelty: 1.0
+      specificity: 1.25
+      practicality: 1.25
+      expertise_depth: 1.0
+      evidence_strength: 1.0
+      memorability: 1.0
+  investing:
+    weights:
+      novelty: 1.25
+      specificity: 1.25
+      practicality: 1.0
+      expertise_depth: 1.25
+      evidence_strength: 1.0
+      memorability: 1.0
+  operator_product:
+    weights:
+      novelty: 1.35
+      specificity: 1.35
+      practicality: 1.2
+      expertise_depth: 1.25
+      evidence_strength: 1.0
+      memorability: 1.35
+target_ranges:
+  short: [5, 7]
+  medium: [8, 12]
+  long: [12, 15]

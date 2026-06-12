@@ -1,0 +1,7 @@
+Podcast: Product Mechanics
+Episode: Decision Quality
+
+00:01:20 Speaker 1: Instead of debating opinions, we ask what decision would change if this claim were false, then run one falsification test before roadmap commitment.
+00:05:10 Speaker 1: The team writes one-page pre-mortems before large launches, and launch regression incidents dropped 31% over two quarters.
+00:11:45 Speaker 2: We learned in production that alerts without owners are noise; every alert now has a named responder and median response time fell from 42 to 18 minutes.
+00:16:00 Speaker 2: Work hard.

@@ -1,0 +1,6 @@
+Podcast: Product Mechanics
+Episode: Insight to Roadmap
+
+00:01:11 Elena Park: A surprising insight was that users said onboarding was clear, yet activation lagged because the first success moment happened too late.
+00:06:44 Elena Park: We changed the first-run flow to reach value in under 90 seconds and activation rose 23%.
+00:12:30 Nikhil Rao: Every roadmap item now includes measurable user behavior and a fallback if the metric does not move.

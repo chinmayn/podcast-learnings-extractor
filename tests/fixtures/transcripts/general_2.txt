@@ -1,0 +1,7 @@
+Podcast: Durable Ideas
+Episode: Operator Notes
+
+[00:02:10] Host: A useful framework is to separate reversible from irreversible decisions; it reduces anxiety and speeds execution.
+[00:05:25] Guest: After running support for three years, we found that every recurring ticket needed a product owner and a deadline, not another FAQ page.
+[00:09:01] Guest: We replaced status meetings with written updates and recovered six hours per manager per week.
+[00:14:02] Host: Believe in yourself and never give up.

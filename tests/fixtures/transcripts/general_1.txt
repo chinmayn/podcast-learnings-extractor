@@ -1,0 +1,8 @@
+Podcast: High Signal Talks
+Episode: Systems That Compound
+Published: 2026-01-03
+
+00:00:12 Alex Rivera: The counterintuitive lesson is that process docs are not bureaucracy; they are compounding assets because each decision gets cheaper to revisit.
+00:04:10 Alex Rivera: We learned the hard way that weekly review without a written scorecard turns into storytelling, so we measure one leading metric per project.
+00:11:02 Jordan Lee: Instead of adding people during chaos, we paused intake for 2 weeks, wrote failure modes, and ship rate went up 18%.
+00:18:40 Jordan Lee: Work hard and stay consistent.

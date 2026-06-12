@@ -1,0 +1,26 @@
+name: LLM Judge (Manual)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  llm-judge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: uv sync --dev
+      - name: Run placeholder judge report
+        run: |
+          mkdir -p artifacts
+          echo "manual_dispatch: true" > artifacts/llm_judge_report.txt
+          echo "status: implement agent-driven judge prompts in runtime" >> artifacts/llm_judge_report.txt
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: llm-judge-report
+          path: artifacts/llm_judge_report.txt

@@ -1,0 +1,6 @@
+Podcast: Long Horizon Capital
+Episode: Underwriting Discipline
+
+00:00:48 Dana Mills: The hardest-earned lesson is that great narratives can hide weak unit economics, so underwriting starts with cash conversion and retention cohorts.
+00:08:09 Dana Mills: We track variance between investment memo assumptions and reality every quarter, then adjust hit-rate expectations and write the miss reason in a decision log.
+00:15:12 Omar Shah: Position sizing should reflect downside clarity, not conviction volume, because drawdown math punishes oversized errors more than it rewards noisy upside.

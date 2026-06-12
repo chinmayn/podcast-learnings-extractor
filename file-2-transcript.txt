@@ -1,0 +1,1286 @@
+
+
+--- PAGE 1 ---
+Introduction
+Patrick
+My guest today is Brian Chesky, the co-founder and CEO of Airbnb. Our conversation traces the 
+path from his early training as an industrial designer at RISD through the pandemic moment that 
+forced him into founder mode.
+He explains what he calls AI founder mode, and why it will demand even more attention to the 
+details. He walks through his eleven-star exercise, which I've used personally many times over 
+the years, which is his way of imagining the most absurd version of a customer experience as a 
+path to product-market fit.
+We talk about why founders are rarely good early CEOs and what changed him when he 
+stopped chasing adulation and started making things for the love of making them. Please enjoy 
+this great conversation with Brian Chesky.
+Brian's Industrial Design Background
+Patrick
+Before we hit go here, we were talking about industrial design, which you studied at RISD, and I 
+have this weird affinity for the history of this topic, just because Raymond Loewy, one of the 
+famous industrial designers, helped me a lot in my career indirectly. I'd love to hear you just riff 
+on the influence that guys like him had in your early studies, and why you studied that in the 
+first place. It's such an interesting background.
+Brian
+I was an artist growing up, but I didn't know what to do with my life, and I went to the Rhode 
+Island School of Design. And at RISD, when you're a freshman, you have to pick a major. I'm 
+17 years old, and I'm like, okay, in three months, I have to decide what I'm gonna do with the 
+rest of my life.
+And I remember the department head for industrial design came. I'd never even heard of the 
+term industrial design. I don't know what it was, and they said industrial design is the design 
+of everything from a toothbrush to a spaceship and everything in between. I immediately 
+said, that's what I want to do with my life, because I was thinking of maybe being an 
+architect or something like that.
+And so I started learning about industrial design, and I learned about Charles and Ray 
+Eames, and Raymond Loewy. Raymond Loewy was probably the most important industrial 
+designer of the 20th century, designed so many incredible products. The first designer of 
+Air Force One. He designed a lot of consumer products, very beautiful consumer products. 
+He designed a lot of automotive devices, cars, and he had a profound impact, I think, on 
+society.
+And as I was studying the history of industrial design, it was so incredible, because the 
+industrial design field is a deeply technical field. If you think about architecture, it's fairly 
+technical, but it's a more known boundary. There's buildings, and there's commercial, there's 
+residential, there's retail. There's only so much variation. It's a multi-thousand-year-old field.
+Industrial design, for the most part, really started with Josiah Wedgwood. It was like, it's 
+really the mass industrial products, so industrial design is really new from the industrial 
+Invest Like the Best - AI Founder Mode
+Page 1 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 2 ---
+revolution. And it used to be analog things. The first industrial design was chairs and 
+tabletop dishes and bowls. But as technology grows, suddenly industrial design becomes 
+cars and airplanes, and now you have microwaves and refrigerators, and you have all these 
+things in the 20th century, radios. And then eventually, it becomes medical equipment, like 
+ventilators, and then with computers. A lot of people – the most famous industrial design 
+product in the world is the iPhone, and the vastness of industrial design is unbelievable.
+The intimate relationship you have with a product is incredible. I remember when I grew up 
+in the 1980s, I loved video games. I played with a Game Boy, a Game Gear, Super Nintendo. 
+Or I remember Nike in the 80s and 90s, those sneakers, there were the Reebok pumps. 
+These products captured kids' imaginations, and they had a very intimate relationship with 
+you. They really had a sense of personality, and computers in particular were something I 
+was really, really interested in.
+And then of course, you get to the golden age of Apple, starting probably in 1998 with the 
+iMac. And to Jony Ive, who was my hero. So I went to RISD, and when I was at RISD, Apple 
+was the golden age of industrial design. They really educated the public about design. Once 
+they were educated, they couldn't unsee great products. And that captured my imagination.
+What I loved about industrial design was A, it was very technical. You work with mechanical 
+engineers, you work with electrical engineers. B, here's the thing about industrial design – 
+it's almost different than any other design. This is also true of fashion design. A design is 
+only successful if it sells.
+So if we design an office building, an architect can win awards in their office building, and it 
+can never get leased. You can design a house, but no one looks at, what was the retail value 
+of the house. So the awards are detached from the commercial success. If you design a 
+product and no one buys it, it's considered a failure.
+And so because the commercial success matters, you have to think about marketing, 
+manufacturing, distribution, solving problems. It's not just about winning awards. It's about 
+being viable to a customer.
+The other thing is, it's very much a problem-solving field. It's got so many different 
+boundaries. And it's very much about empathy, about user journeys. More than, I think, any 
+other design field, I think industrial design always seemed like it was the kind of field where 
+you put yourself in the shoes of the user, and you design these user journeys.
+And I think they really teach industrial design through user journeys. It's a very specific type 
+of field. And I think that really prepared me for designing – I'll just give you one example. 
+One of the projects I designed when I graduated RISD was a child's ventilator, a child's 
+breathing machine. And instead of just thinking about the design of the ventilator, one of 
+the projects I had to do was imagine being the child in a hospital.
+And so I had to imagine being a child. It's hard to do, but you're six years old. Imagine you're 
+six, and you're scared, and you're looking up at a breathing machine. And imagine the 
+parents. The parents go in, and the parents are like, is my child going to be okay? If this 
+breathing machine seems ominous, and it's keeping you alive, the parents are going to freak 
+out. Like, what's wrong with my child?
+The other thing I learned is that – one of the interesting things that happened was the nurse 
+technicians, the really technical nurses. It was a weird thing, they had no problem that these 
+things were complicated. But the hospital wanted a breathing machine that was so simple 
+that everyone can learn how to use it. Except the nurse technicians had pride that only they 
+Invest Like the Best - AI Founder Mode
+Page 2 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 3 ---
+knew how to use it.
+So you had to weigh the stakeholders. How do you design something from the vantage 
+point of a child, consider how it imbues to the parents, how could it be universally useful for 
+everyone, without threatening people's jobs? You see, there's so many dimensions. That 
+just, I think, really prepared me for this field.
+There's no product managers in industrial design. You are the PM. There's industrial 
+designers and there's engineers, and there's program managers. So the industrial designer is 
+the product manager. A design product is one function.
+The Role of a CEO: Give Ground Grudgingly
+Patrick
+Do you think the world's going to go that way now? You're obviously famous for helping usher in 
+this founder mode idea. That was kind of pre-Opus 4.6 or whatever. There's another layer to that 
+now, I'm curious what we would call it.
+But it seems like for the first time again, someone even like you running a very large company 
+with lots of people, can disintermediate lots of the steps between idea and outcome. And this 
+design stuff may be even more applicable than ever.
+What is the new mode like? Because everyone's trying to figure out, how do I run a company in 
+this era? So how would you describe the new capabilities and the mode through the lens of 
+this?
+Brian
+You know, founder mode was something that Paul Graham coined, but based on experience 
+I had. I think people are basically born good founders. Or said differently, it's innate. You 
+don't have to learn how to be a good founder. It's like you jump in the pool, you learn how to 
+swim. No one is born a good CEO. And the job of CEO is completely counterintuitive. And 
+almost all of your intuition about what to do is wrong.
+And so the problem is we founders never were really prepared to be great CEOs. We 
+founders were taught to learn by doing, and that's great for a founder. It's not good as a 
+CEO. You do not want to learn on the job how to be a CEO. In other words, trial and error is 
+bad for a CEO. You know why trial and error is really bad? Because you hire somebody, they 
+build an empire, they leave, and now you've got to unwind their empire. And it takes like four 
+years. So you've wasted years.
+So actually learning how to be CEO is something you should learn. And so I learned the hard 
+way. And I basically learned that what happened was founders were over-delegating their 
+companies to these professional managers. I'm not disparaging them, but they were 
+detaching themselves, and they were being managed rather than managing the company.
+And it was really about not apologizing about how you run the company, being in the 
+details. That was founder mode.
+Patrick
+Was there a moment that it clicked for you that you had to change the mode?
+Brian
+Invest Like the Best - AI Founder Mode
+Page 3 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 4 ---
+Yes. The pandemic. Two things happened. Actually, speaking of Jony Ive and Apple, and 
+another person named Hiroki here. I spent the 2010s riding a rocket ship. Airbnb, Uber, a 
+few of us, we went on these crazy rocket ships that OpenAI and Anthropic are doing now. It 
+was awesome. It was amazing.
+But by the end of the last decade, around 2019, I remember waking up one day and it was 
+completely unrecognizable, the company I was running. I had like 7,000 employees, I didn't 
+know what anyone was doing. I felt like I was in a car without a steering wheel and I just 
+could not turn the company. I was like, "Turn left!". And the company would go right.
+Actually, not only did I feel like I was not in control, I don't think anyone felt like they were in 
+control. It was just a free for all. Thousands of decisions being made for me, me overly 
+deferring, not listening to my intuition. And I got to this point where I remember having this 
+dream, and I told my co-founders, I had a dream in late 2019 where I felt like I'd left the 
+company for 10 years and I'd come back and I was like, somebody had been running the 
+company for 10 years. And they turned it into this giant political bureaucracy. And I didn't 
+even recognize the company.
+And then I realized, oh my God, it was me the whole time. And so it was my fault. I had 
+actually enabled all this to happen. And then I started talking to people and they all had the 
+same experience. And all these founders felt like we were all made to feel crazy because we 
+had this instinct.
+So around the same time as the pandemic, I hired a guy named Hiroki Asai. He was from 
+Apple, and he told me about how Steve Jobs ran Apple. And Steve Jobs, when he came 
+back to Apple in 1997, in July of 1997, they were nine days from bankruptcy. And he 
+basically just went into founder mode, what you'd call founder mode. He got into the details 
+of every little detail.
+And I wanted to do that, but initially the company braced against it. It was almost like it 
+repelled against it. And then the pandemic happened. And we lost 80% of our business in 
+eight weeks. We were in total crisis mode. At that moment, I went from peacetime to 
+wartime. And then I just totally took control of the entire company, and I just never let go. 
+Over time, basically what I did is I reviewed every single thing for two, three years. I worked 
+like 100 hours a week, reviewed every little detail of the company.
+My vision wasn't do this forever. My vision wasn't to micromanage forever. My vision was, 
+before I empower people, I need to know what's going on. This notion that great leadership 
+is hiring great people and trusting them to know what to do. Well, how do you know they're 
+great if you're not auditing what they're doing?
+And you actually want to start hands on, under control, and give ground grudgingly. 
+Everyone does the opposite. They let go, they hire someone, they go in the wrong direction. 
+And by the way, that's bad for the leader. You're not training them. So to bring it back to 
+your question, that's founder mode. We need AI founder mode. AI founder mode is going to 
+be even more intense than founder mode.
+What AI Founder Mode Looks Like
+Patrick
+What are the principles that you're thinking about as you go into it?
+Invest Like the Best - AI Founder Mode
+Page 4 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 5 ---
+Brian
+I think AI founder mode, you're in significantly more details. Because you have almost 
+everything on demand. The mechanism of founder mode was I had a lot of meetings, 
+because that was the only way I could get information. So I would probably do 35 hours of 
+meetings, which is very similar to the way Steve ran Apple.
+I wouldn't do one-on-ones. I'd only do group meetings. I'd do a recurring thing where I 
+review every single thing in the company, either on a weekly basis, bi-weekly, monthly or 
+quarterly.
+Patrick
+In person?
+Brian
+Live, in person, group meeting, and I'd have the full chain of command. A lot of companies, 
+you have to get your boss to approve it, and your boss's boss to approve it, and your boss's 
+boss's boss to approve it. I'd have the full chain of command in the room, and anyone could 
+give their opinion.
+I would make all the final decisions. I would not speak first. I'd usually speak last. And I'd 
+usually agree with the team. But 10% of the time, I'd disagree. But I'd ratify every decision. It 
+was a very clear chain of command. But this was a meeting-based culture.
+I think in AI, I think we're going to move away from meeting-based to asynchronous. And 
+we're fairly remote, and so I think that will benefit us. I think we're going to have a lot fewer 
+layers of management. I think there was an old famous saying, the Catholic Church has been 
+going on for 2,000 years and only had four layers of management. Why does every other 
+company have seven, eight, nine layers of management?
+I know there's this general idea, as a thought experiment, what if I could theoretically 
+manage all 7,000 people flat? I don't think that's a good idea. I think that's an extreme. But I 
+do think going to a few layers of management would make a lot of sense.
+I'm in the middle of trying to think about how to redesign the company. I think every single 
+person in this company's job will change. I don't know how. I've not wanted to make any 
+rash changes.
+What I'm mainly doing now is trying to get people to adopt AI tools. And I want to see how 
+everyone's job changes in the world of AI tooling. And then I want to basically embark on a 
+fundamental redesign.
+I don't think people managers will have any value in the future. When I think of people 
+managers, people that only manage people, I think everyone's going to have to be a hybrid 
+people manager or manager IC.
+Patrick
+Meaning they have to have contact with reality in some sense? A thing a customer ends up 
+seeing or touching.
+Brian
+Yes. An engineer would call it, they have to be technical. In other words, every engineer 
+Invest Like the Best - AI Founder Mode
+Page 5 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 6 ---
+needs to code. Even the managers need to code. And whatever the version of that is for 
+your field, you need to code. So if you're a lawyer, you're just not managing people, you 
+have to actually read the case law and you have to get involved.
+And that makes sense, right? You can't just be these managers where you're kind of 
+people's therapist and you're just doing meetings, you're doing one-on-ones. People who 
+have lots of recurring one-on-ones are not going to survive. Because what they're doing is 
+like that, oh, you come with me with whatever problem is, I'm here to help you, like a mentor 
+or professor. That kind of leadership style is not going to work. You need to have context.
+And I think a lot of people will survive this age of AI. The two types of people that will not 
+survive the age of AI are two types of people. Pure people managers who think it's all about 
+just leadership. No, it's about content and leadership. I hear about design leaders where the 
+heads of design, they don't actually manage the design. Jony Ive manages the design – he 
+designs, and he leads people. A design leader who only manages the people, that's crazy to 
+me. The way Frank Lloyd managed his design team is through the work.
+I say you manage people through the work. You don't manage the people, you manage the 
+work. Otherwise, what are you doing? I mean, maybe a couple times a year you should have 
+a check-in, have a heart-to-heart, ask them about their family, like build relationships. You 
+should do that. You should have relationships. That's not a day-to-day thing. You're not their 
+therapist. You're managing people through the work.
+So two types of people will not make the shift to AI or pure people managers and people 
+that are rigid and don't want to change and evolve. As long as you've got a growth mindset, 
+I think the tools are going to be very easy. There's an economic incentive for the tools to be 
+so easy everyone can figure them out. So I don't think the AI tools are going to be 
+complicated.
+Right now, there's a lot of command line. I think Clawdbot and Cowork are not the most 
+intuitive to an average person, but I think economic incentives will be for this to become 
+incredibly intuitive.
+I think AI is really an enterprise thing right now. If you take out ChatGPT and people 
+screwing around like image generation, it's pretty much just an enterprise phenomenon. I'm 
+on the board of Y Combinator. 175 companies last batch, 159 were enterprise. There are no 
+consumer companies. Because there's no consumer companies, the incentive to make the 
+interfaces really simple is not there, because it's their job to figure out the interface.
+The next wave of AI is going to be consumer AI. Consumer AI is going to be the big prize. 
+Can you think of a consumer AI company? Maybe OpenAI, but most of their energy is now 
+going to Codex. Google, yeah, with Gemini, but most of it's still going to search. They don't 
+want to cannibalize their business.
+I think that's where it's all going to go. I'm trying to start thinking about AI as a consumer 
+play and how do we make tools so simple that everyone here can figure out how to use 
+them.
+Why Nobody Has Built Consumer AI (Yet)
+Patrick
+It's surprising that so few have tackled consumer. So many of the biggest companies in history 
+Invest Like the Best - AI Founder Mode
+Page 6 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 7 ---
+are consumer companies. You built one of the great consumer companies of the last generation 
+of companies.
+What advice would you give to people that do want to build consumer businesses using this 
+technology? If the next batch of YC startups were to invert because of your advice, what would 
+you tell them? How would you guide them?
+I'm so curious why you think there aren't more. It's surprising.
+Brian
+Here are the three or four reasons I think it's happening. Number one, I think a lot of people, 
+when ChatGPT came out were afraid. They were afraid ChatGPT was going to kill their 
+business. I think a lot of investors didn't want to invest in something where they thought 
+ChatGPT was going to kill it.
+Number two, the business model is tricky. There is no consumer business model for AI that 
+I've seen yet. For example, ChatGPT, there's three ways it can monetize. Subscriptions – 
+unfortunately, they're probably going to hit a local maximum percentage of users 
+subscribing because Claude and Gemini are giving it away for free.
+Ads, again, they're hitting a local maximum because Claude and Gemini are not going to do 
+ads. Then e-commerce, they shut down the third-party apps. And the inference costs are 
+expensive enough that they're burning a lot of money.
+I think the first thing is you need to have a business model around consumer AI. You can't 
+just be in the business of information, because people are not trained to pay for 
+information.
+The second problem is distribution needs to mature. Now again, the top three apps in the 
+app store are AI, so it does prove that if you have something revolutionary, you'll find your 
+way to the top.
+The third thing is, while I think Silicon Valley, we like to describe ourselves as rebels, I think, 
+and maybe it's a little bit like the always-on nature of Twitter, I think it's very trend-based 
+and vibe-based. I think there's a little bit of everyone kind of does what everyone kind of 
+does, if that makes sense. And I think the trend is enterprise.
+The other thing is with Y Combinator, we tell entrepreneurs, get other YC startups to be 
+your first users. It's a really great distribution strategy. The way we got our first users is you 
+do things that don't scale. Now, what happened was that has been taken to the logical 
+extension that everyone just keeps making enterprise companies.
+Maybe finally, the reason people aren't doing consumer companies is they're just harder. 
+They're more hits-driven. The prize is bigger, but the risk is higher. It's more all or nothing. 
+You can pick a narrow vertical, build a good medium to large-sized business that's pretty 
+straightforward. You can get other YC companies to adopt it, and you can grow into larger 
+and larger enterprise.
+It is a much more hits-driven business. You have to be good at a lot more things. You 
+generally have to be better at design, marketing, culture, press. It's not purely technology 
+and sales, which is what I'd say enterprise is. You make a product. It can be a technology-
+based product. Oftentimes, in enterprise, the person using the product is not the person 
+buying the product, so sales becomes really important, but you can start sales really small 
+with some companies. It's really hard to figure out how do you start small consumer? Who 
+Invest Like the Best - AI Founder Mode
+Page 7 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 8 ---
+do you start with on the street?
+I think these are the reasons why, but it might also just be that everyone's doing enterprise 
+because everyone's doing enterprise, and it's a trend. My prediction is that we're living in the 
+age of enterprise AI, and I think in the next 12 to 24 months, you're going to see the 
+beginning of a consumer AI renaissance. Almost every app on my home screen has not 
+changed fundamentally since AI, including Airbnb. I think that's going to change in two 
+years.
+Project Hawaii: Crawl, Run, Walk, Fly, Repeat
+Patrick
+On your most recent earnings call, you referenced this thing – Project Hawaii, I think it was 
+called – which is the on-the-ground direct application of the soon-to-be-defined founder AI 
+mode or whatever.
+Maybe just describe what that is and how you as an incumbent consumer company are trying to 
+make yourself into one of these AI companies, and sort of what's possible with a project like 
+this.
+Brian
+This is such a great story. I had this conundrum. We had 7,000 people, we were down to 
+5,000. I wanted to basically take the magic of the founding of the company in the early 
+stages, when we were in this little apartment working together, and I wanted to work with a 
+team of 10 people, and I wanted to have that team work on one problem.
+So we ended up focusing on one problem, we said, let's put a team together to focus on 
+improving the guest experience, improving conversion rate. Conversion rate is basically 
+search to book, the conversion rate of people typing in the location and dates and booking. 
+There's a funnel, and you can basically measure the funnel, and you can do A-B test.
+But more than A-B testing, I wanted to do something where the north star was let's make 
+the experience better and increase conversion. We're going to start with a better user 
+experience.
+So we put together a team, I think it was like 10 or 12 people. Designers, engineers, a couple 
+of product people, data scientists. It was mostly just a pure software team. We treated it 
+like a little startup. We said, we're going to just focus, and we're going to do a system of 
+crawl, walk, run, then fly.
+Crawl, fix the bugs, fix the problems of conversion rate, just the easy things. Once you build 
+a little bit more confidence, walk. Start to develop features, Really start to reframe the 
+journey. Then run. Rethink the entire flow. Big features. Fly. Completely reinvent yourself. 
+Everything's going to be measured. Everything is going to be operationalized.
+The team's results were phenomenal. They ended up delivering the equivalent of, I think in 
+year one, $200 or $300 million in revenue for the company. The following year, it was like 
+$400 or $500 million. Now, we're at a run rate of over 600 basis points, 600 basis points of 
+$13, $14 billion. You get the sense of how much of a lever that is.
+It was just one team. It grew into dozens and dozens of people, maybe 50 or 60 people, but 
+it was this really lean team.
+Invest Like the Best - AI Founder Mode
+Page 8 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 9 ---
+We took that team, and we said, what if we apply it to the next problem, pricing? Same 
+people, another team, totally different team, same model, then another model, then another 
+model. I really tried to work with a team. Initially, I would meet with them every week. Then it 
+became every other week and then every month. My general philosophy is start really 
+hands-on and let go over time.
+I'm not a golfer, but I took a couple of golf lessons. Here's an analogy for management. If 
+you learn golf, you want to learn with a golf instructor before you build any habits, because 
+if you learn on your own, you're going to have a weird swing. Then when you get a golf 
+instructor, they've got to change your muscle memory. So the golf instructor's got to watch 
+you swing thousands of times. Eventually, they don't need to see it. You let go over time.
+What most founders do is the opposite. They bring these people in, they let them figure it 
+out, and then they intervene later, but they already have the wrong muscle memory. So I 
+decided, I'm going to be totally hands-on, do everything with the team, teach them 
+everything I know, and let go. Then do it with the next team. Then I had teams learn from 
+other teams.
+Then when we launched Services and Experiences, we basically found this other way of 
+innovating. So here's a riddle, or it was a riddle to me. Airbnb, we had this core business that 
+was really successful. It did nearly $100 billion a year in gross sales. For every $1,000 spent 
+in the world, $1 was spent on Airbnb.
+Except we had the problem where we're like a one-hit wonder. For 18 years, I couldn't get a 
+second hit out. I kept wondering, why is this not working? The answer is too obvious. It was 
+staring us in the face. We kept having the burden of trying to scale these businesses at a 
+global scale from the beginning.
+When we started Airbnb, we started in one city, New York City. We had 100 users. I was in Y 
+Combinator. Paul Graham goes, where are your users? I'm like, they're in New York. We have 
+not many, but they're in New York. He goes, you're in Mountain View. Your users are in New 
+York. What are you doing here? We went door-to-door meeting users. The basic philosophy 
+is make the problem as small as possible. Get to product market fit, then scale.
+We launched Services and Experiences last year. It didn't work right away. I'm like, oh shit. 
+We launched Services and Experiences in 100 cities. I went back and I thought to myself, 
+wait a second. Airbnb launched in New York. Uber launched in San Francisco. DoorDash 
+launched in Palo Alto. Let's make the problem small and just perfect a city.
+We started doing this with new businesses. We basically, with any new business, we're 
+going to do one to 10 to many. We'll pilot in one market, any idea. If we get the market to 
+work, we'll go to 10. If we get to 10 and it works, we'll industrialize.
+It took us 16 years to get to our second and third business. We started getting those two 
+working. Now, we have 10 to 20 pilots. Eventually, we'll have 50 to 70 new verticals. This is 
+the Hawaii system. It's basically taking this giant company, making it a really small elite 
+team. It's like the Navy SEALs. I work with the teams really leanly.
+Make the problem as small as possible. I think that's a key thing – make the problem as small 
+as possible, dominate a niche. Peter Thiel used to say this. He was one of our first investors. 
+He said, it's better to have a monopoly of a tiny market than a small share of a big market. 
+This is counterintuitive. Every investor wants to go into big markets. I don't like big markets. 
+Big markets have a lot of competition. Go into a small market and make it big.
+Invest Like the Best - AI Founder Mode
+Page 9 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 10 ---
+To Boil an Ocean, Heat the Bathtub First
+Patrick
+Is the reason for both of these things, the idea that it works in Toronto but not at 100 city scale, 
+and the reason a 10-person team can outperform a 100-person team – is the shared reason 
+some sort of better contact with reality? Somehow reality starts getting distorted as you get 
+bigger or something?
+Brian
+This comes back to the most important piece of advice I ever got. The first day at Y 
+Combinator, Paul Graham said, "It's better to have 100 people love you than a million people 
+sort of like you."
+That came from Paul Buchheit. Paul Buchheit was a partner at Y Combinator. He created 
+Gmail. The old famous story was he created Gmail, and it took him two years. They said, you 
+can't ship it until 100 people inside of Google love it. It actually took two years to get 100 
+people to actually like the product.
+But once 100 people like something, 100 million people like it. It's like, the sample size is 
+enough. The problem is when you try to make something a million people like – you can't 
+talk to a million people. So you end up with this shallow swimming pool. It's like you're trying 
+to heat up an ocean. The ocean just – it takes too long to heat up and you can't tell. Instead 
+of heating up an ocean, heat up a bathtub. Make the problem as small as possible.
+And you're close to the customer. In fact, if you only are focused on one city or even a 
+subset of city, you can talk to every person. You can put all of these resources on a tiny 
+problem. I guarantee if you take a ton of resources and you put them on a tiny problem, the 
+smaller the problem, the more you'll change the numbers, the trajectory.
+That will teach you lessons. And they're to do things that don't scale, then you scale. The 
+scaling is industrialization. But product-market fit is a distinct problem from industrialization. 
+You want to basically make the problem as small as possible, understand the user, put 
+yourself in their shoes, blow their mind, do things you've never thought before, do them by 
+hand, make them unscalable, don't worry how much it costs. Just prove the model.
+It's like R&D. That is a lot like industrial design. It's what we call prototyping. Before you 
+manufacture something, you prototype, and you make prototype after prototype after 
+prototype. Until you make something that you love for yourself or someone loves. So yes, 
+the smaller the problem, the more there's fewer abstraction layers. You're actually on the 
+ground. You're talking to people. That's how you prove it. Hawaii to these pilots, it's all the 
+same thing.
+By the way, same thing with AI. You're removing abstraction layers, you're making the 
+problem as small as possible, and you're going directly to the source. I think that's a principle 
+that all these things have in common.
+Patrick
+It's like we're playing this game of telephone if we don't do it that way, and you just lose 
+information.
+Brian
+Invest Like the Best - AI Founder Mode
+Page 10 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 11 ---
+This is why founders don't like running large companies. They end up in a game of 
+telephone. They say something and then it goes down like five layers and then it goes back 
+up five layers, and then there are these meetings, and the meetings become like system 
+reviews. Literally, the lowest point for me when I was having meetings about meetings.
+Patrick
+You've gotten into this new mode. It's called founder mode. It's not called CEO mode.
+Do you think you're now a good CEO?
+Brian
+I think I am. I think I was naturally a good founder, although I would say I also got really 
+lucky, because I had two great co-founders, and damn, did that I luck out on that. I think I 
+was a very good early stage CEO, and I think the moment I had to have an executive team, I 
+really struggled to make the shift from a founder to CEO. I really struggled.
+And I think in the 2010s, I do not think I was a great CEO. I think we paid the price for my 
+learning curve. And I think the pandemic was a rude awakening for me. I think I was conflict 
+averse.
+By the way, somebody once said a pitcher never takes himself off the mound. As a manager, 
+you've got to go take them off the mound. And I was always helping people. I didn't want to 
+hurt people's feelings. I didn't want to take them to take them off the mound. And the 
+longer you leave a pitcher on the mound, the more home runs they give up, the more upset 
+they're getting, and they're still going to be angry at you no matter when you take off the 
+mound.
+So I don't think I was naturally a good CEO. And I remember up to the pandemic, at one 
+point I wondered if I'm just not meant to be a CEO. Maybe I'm not meant to do it. And then 
+the pandemic happened. We had a near death experience. And I said, well screw all the 
+rumination. It's do or die. And I feel like I learned how to do the job.
+There's really a few phases of CEO. Have an idea, get to product-market fit, product market 
+fit to hyper growth, hyper growth scale to become a real company – real company as in 
+profitable and public, like, and then the last stage, and I did all that, you know, we have like 
+40% free cash flow margin. We're very profitable. We do a hundred billion dollars in sales, 
+customer sales.
+The last phase of a CEO is reinventing the company – product extension. And the reason 
+our stock has been flat is because we only do one thing. And we have started to saturate a 
+little bit of the core idea. So we've had to reinvent ourselves. We've had to do product 
+extension. So I've still got to prove myself.
+And then there's another proof point. Can I navigate this transformation of AI? I think 
+founder mode is going to be the only way to operate in the age of AI. If you're a giant 
+professional CEO, I think you can operate in a founder mode. But if you're risk averse, you 
+want to be incremental, those types of people are not going to survive the age of AI.
+So I think there was an old Albert Einstein quote, he said, the best way to keep your balance 
+on a bicycle is to keep moving. You're going to have to keep moving. Founders are going to 
+be really well primed or really well set up for this age of AI, because we kind of have to 
+redesign our whole company from scratch again.
+Invest Like the Best - AI Founder Mode
+Page 11 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 12 ---
+Lessons from Apple and John Wooden
+Patrick
+Was there anything else that Hiroki taught you? Because Steve was perhaps the literal ultimate 
+example of everything you just said. Focused on the details, in the weeds forever, reinvention of 
+the company.
+Brian
+Before I say, just to say who Hiroki is, everyone knows Jony Ive – Hiroki is a bit of an unsung 
+hero. I always heard about him, he's like this legendary mythical figure that was elusive. 
+There's almost no photos of him online, there's no videos of him. He was never out in front. 
+But he was Steve Jobs' creative director. It was a function under marketing. He did the ads, 
+he did the graphic design. He was really responsible for, you know that black type with a 
+gray font, and the product in front of white. That was really his aesthetic.
+He taught me two principles of Apple that I brought. One was simplicity. I think startups are 
+like – when you start a company, because you have no money and you're so constrained, 
+you're naturally simple. Lack of abundance creates natural constraints. And so simplicity is 
+thrust upon you. And that is good for you.
+And then once you raise a bunch of money and hire a bunch of people, you go in a lot of 
+directions, then you lose your sense of focus. How many startups can we think of today 
+who have struggled from lack of focus? Can probably name a few. So you start to lose your 
+muscle for simplicity.
+Hiroki taught me simplicity. And he taught me that simplicity is not removing things. 
+Simplicity is distilling something so fundamentally that you understand its essence. I know 
+Steve used to say, design is the fundamental soul of a man-made creation that reveals itself 
+through subsequent layers.
+In other words, great design is about distilling something to its essence. It's kind of what 
+Elon does with SpaceX where he talks about first principles. And first principles is kind of a 
+physics term, but it's also a design term. It's about understanding, if I'm going to reinvent 
+this product, I have to understand the properties of glass. I have to understand everything 
+about it, to distill it to its essence. So I got obsessed with simplicity, simplicity of our 
+products, simplicity of our organization, simplicity of everything.
+The other one was a sense of craft and details. How you do anything is how you do 
+everything. And I said, everything must be perfect. It comes from – there's a book that a lot 
+of people in Silicon Valley recommend, The Score Takes Care of Itself. Bill Walsh, the coach 
+of the San Francisco 49ers. John Wooden, winningest coach in college basketball history, 
+UCLA. Same principle.
+First day at UCLA, so John Wooden won 10 NCAA champions over 12 years. First day, first 
+hour with his team, he spends an hour teaching how to put your socks on. One hour, and he 
+said, put your socks on this way.
+Patrick
+Very Mr. Miyagi.
+Brian
+Invest Like the Best - AI Founder Mode
+Page 12 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 13 ---
+Yeah. One hour teaching you how to put your socks on. It's a metaphor. Everything was that 
+rigorous. Bill Walsh said the way you tuck your jersey into your pants was one of 10,000 
+details that determine whether you won or not. Basically, don't focus on winning. Focus on 
+getting all the inputs perfect. And if you get everything perfect, then you will win. And you 
+don't focus on the scorecard.
+We do focus on growth, but we kind of stopped focusing on growth. We started focusing 
+on making everything perfect. And if everything is perfect, and you don't grow, then you 
+focused on the wrong inputs. But if you have the right inputs, and you make them perfect, 
+then you'll grow really fast. And so that's really what I learned from him.
+He really taught me founder mode. Because I had never met Steve, so I only knew through 
+Hiroki. And I said, well, I love this. I'm an artist, I'm a designer. I get to have more control of 
+the product. I get to make everything perfect.
+The initial attempt at founder mode created giant revolts. Everyone hated it, because 
+everyone thought I was micromanaging. And I learned something fundamental. Initially, 
+everyone hated it. And by the end, everyone loved it. The people who hated it left, so maybe 
+there's like selection bias. The people who liked it stayed.
+But even the people that thought they wanted autonomy and independence and 
+empowerment – what they didn't realize was control and power is not zero-sum. It's not like 
+if I have all the power, you don't. There's a scenario where we're all powerless, and there's 
+also a scenario where if I have power, I can therefore give you power. It's not zero-sum. This 
+is the problem people don't understand. If I have more power and control, I can give you 
+more power and control, and I can hand it off to you.
+It's about the idea that the car has a steering wheel. You turn it left, and it actually goes left. 
+I do think it's all about the company rowing in one direction. That's it.
+The Eleven-Star Experience
+Patrick
+The thing that you've said historically that had the largest impact on me was this notion of the 
+eleven-star experience, the exercise of going from not a five-star, but a six-star, and actually 
+forcing yourself to write it.
+And I have this idea in mind because of this idea of simplicity and distillation. And it's a beautiful 
+thing, right? It's ultimately empathetic with the customer.
+But why is that idea in practice so powerful? What happens as you go up the star count to 
+eleven stars?
+Brian
+Let me do a one-minute on what it is. Basically, when you book an Airbnb, most people 
+leave a five-star. And if you leave a four-star, it's a bad experience. Five-star, everything 
+went as planned. So it's called review compression, similar to Uber. You always leave a five-
+star. And if you leave anything other than a five-star, something really went wrong.
+But what if the driver was really amazing? You can only leave a five-star. So I started 
+imagining, what if we could give a six-star? And I did this exercise from six to like ten or 
+eleven stars. So a five-star, let's say take one moment, checking into an Airbnb. Five-star 
+Invest Like the Best - AI Founder Mode
+Page 13 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 14 ---
+check-in is you get there and the host greets you, or there's a door code and it works. In 
+other words, nothing went wrong and you give a five-star. Anything went wrong, you give a 
+four-star or less. That's review compression.
+What if you went above and beyond? So what would a six-star look like? A six-star would 
+look like, you basically get to the Airbnb and there's your favorite wine on the table and 
+there's fruit and there's snacks there and there's a handwritten card. Okay, that's better than 
+just letting me in the house.
+So what's a seven-star experience? Seven-star experience, there's like a limousine or 
+something waiting for me at the airport. They know I like surfing. There's a surfboard waiting 
+for me and they're like showing me around the city, there's all this stuff.
+So what's an eight-star experience? An eight-star experience, I get to the airport, there's an 
+elephant. I go on the elephant. I go on a parade in my honor. I'm like, wow, I feel really 
+special. What's a nine-star experience? I call it the Beatles check-in. I get off the plane, and 
+like the 1964 Beatles, there's 5,000 teenage girls screaming my name with cards, making me 
+feel like I'm a pop star. I get to the front lawn of the Airbnb and there's a press conference in 
+my name.
+So what's a ten-star experience? Ten-star experience, Elon Musk greets me and takes me to 
+space. It's an exercise, it's an exercise in the absurd. You keep pushing to go so absurd – to 
+ten stars – that suddenly six or seven stars doesn't seem crazy at all.
+And the way to get to product market fit is to just create a six or seven-star experience. But 
+you can't create a six or seven-star experience without going beyond. In other words, go 
+beyond the edge of reality and work backwards.
+And so it's kind of a fun exercise. What would be the craziest possible way to blow 
+someone's mind, one person's mind, one customer? And maybe try that, and maybe you 
+can't scale that, because that's like an eight-star experience. But you can probably scale a 
+six-star.
+That difference between the five and six-star is probably different between you and a 
+competitor. And if you can find a way to industrialize it and scale it, you might have 
+product-market fit and something special.
+Patrick
+One of the things that I think about when you give the absurd examples at the high end of the 
+range is this feeling that I've experienced with AI that my imagination had almost atrophied. 
+That by using these tools, I realized how hard it was. Like, oh, I can make anything. And I sit 
+down, I'm like – I have no fucking idea what to make.
+And then as I started making little things, like all of a sudden my imagination got rebooted. And 
+it feels like this exercise is like an imagination exercise.
+Brian
+It is. One of the sayings is, great writing is great thinking. But I find that – I don't know about 
+you – some people have ideas and they think of the ideas and they write them down. 
+Sometimes I figure out the ideas through the act of writing. The act of writing is the act of 
+coming up with ideas. The act of designing is the act of coming up with ideas.
+It's really hard to sit in a room and abstractly think of ideas. You need to do something. And 
+Invest Like the Best - AI Founder Mode
+Page 14 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 15 ---
+so I think what was happening was we didn't have enough tools to express ourselves. I think 
+a lot of the tools were very passive tools. I think increasingly we were spending more and 
+more time on a sit-back experience like social media.
+What I like about AI is I think AI shifts our attention from consumption to creation. Social 
+media, a lot of us spend our time on it, and the only type of creation is giving your opinion. 
+But you're mostly consuming. What I love about AI is it's not about opinions, it's about 
+testing the hypothesis you're making.
+I love what's happening right now. Suddenly all of us have a paintbrush and a canvas to 
+make stuff. I think that AI is going to lead to a renaissance in creativity. I was an artist 
+growing up, I was a pretty good artist, so I had the ability to express ideas.
+Here's an analogy. You ever meet a person – I can probably think of musicians, like Prince – 
+name a musician that probably, in words, couldn't express themselves. But then through 
+music, there's like this dimension you never knew. An artist, they seem really reserved but 
+their art is really emotional.
+So many of us have this creativity inside of us, but we don't have the craftsmanship or tools 
+to express it. And suddenly what AI is going to do is going to give us the ability to express it. 
+We're going to realize there are a lot more creative people than we thought. Because we 
+typically think of creative people as people that know how to express their creativity. It 
+turns out, what if everyone can express it?
+Pablo Picasso once said, all children are born artists, the problems is how to remain an artist 
+as one grows up. Every child's creative. If every child's creative, that means every adult 
+could be creative. I think that every human on this planet is creative. You ask the average 
+person, are you creative? About one in two says they're not. That's my experience. That's 
+not true. It's just that they haven't exercised the muscle. And I think that the magic of AI is 
+what's in our head can manifest.
+But also, as you said, we can develop new ideas in our head because it's a relationship. We 
+maybe have a small idea, we try something, it gives us another idea, and you go on this 
+journey. A lot of people call founders visionaries. We're more expeditionaries. We're on these 
+expeditions. We only call it visions later. We're really just one foot in front of the other.
+Making Things for the Love of It
+Patrick
+Can you talk about the difference between the act of creation in pursuit of – you said people-
+pleasing earlier, achievement, notches on the belt. Versus just for the raw, pure joy of it, which 
+seems to be more the mode you're in now?
+Brian
+I think when I started Airbnb, I don't think we were totally trying to be successful. I like to 
+joke that if I was trying to make money, I would have come up with a better idea than air 
+bed and breakfast. I truly did it for the love and the fun. And somewhere along the way, I got 
+really successful. And that almost became a curse because the success became a 
+scorecard. And then I wanted to get even more successful. It stopped being intrinsic, and it 
+started being a version of status and people-pleasing.
+It took me a little while to realize what I was doing. What I really wanted was love. I think 
+Invest Like the Best - AI Founder Mode
+Page 15 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 16 ---
+that I learned growing up as a child, the way to get love is to be special. The way to be 
+special is to do special things. And if I do special things, I get praise and I feel love. And I 
+think that translated into – if I'm really successful, I will get adulation. And if I get adulation, 
+I'll feel that feeling that I'm always seeking.
+But I didn't do this consciously. I'm not just saying this. It took me many years to realize this 
+is what I was doing. By the way, adulation is kind of like seeking status. So many people seek 
+status. Anyone who's on social media and posting all the time is probably somewhat seeking 
+status. There's nothing wrong with it.
+But the problem is that's not where great products and great companies come from. See, 
+adulation is like a cup with a hole at the bottom. And you keep filling it in, thinking it's love, 
+except it just keeps coming out the bottom. And at some point, you have to confront, who 
+am I doing this for? Am I doing it for other people, for them to briefly love me and commend 
+me to then move on?
+And either way, that's a drug. And it's a drug that, like real drugs, you need a greater hit to 
+get the high. And eventually, it stops working. Eventually, you reach a peak, and it gets really 
+meaningless and empty. And that happened to me.
+And at some point around the pandemic, we go public. We have a $100 billion valuation. It's 
+one of the best days of my life. And the next day, I wake up, I put on sweatpants, I go on a 
+Zoom meeting. It was like it never happened. And it became the saddest day of my life, 
+because I realized, OK, what now? I got all this adulation, and I don't feel any different.
+And that made me reevaluate what I'm doing this for. I had to just come to terms with – I 
+want to do things for pure intrinsic reasons. So I had to basically just detach myself from 
+people's approval. From status. From worrying about how hot Airbnb is or how successful I 
+am, which I never gave a shit about when we started. You start getting accolades, and you 
+want more of them. And you've got to let go of that, because it's a losing game.
+And I just really started focusing on just being heads down. Do the work like you used to do, 
+like when you were a kid. There was light. Just make stuff. Make it for yourself. That great 
+book Rick Rubin, he says an artist is an artist when they make it for themselves and they 
+don't try to make something successful. And I stopped trying to be successful, and I just 
+went back to the basics.
+And I realized a person doesn't know you will never love you. That's OK. The people who love 
+you are the people that know you. And the most important person to love you is yourself. 
+And what you love is the thing you're doing.
+So this became a whole thing. It became about doing it because you love it, putting your 
+heart and soul in it. It's like The Score Takes Care of Itself, it goes back to that. Don't try to 
+be successful. Try to do something wonderful that you love for yourself. Maybe you'll be 
+successful, maybe you won't. But don't focus on who you want to be, focus on what you 
+want to do.
+That was the advice President Obama once told me. He said, if I focus on who I wanted to 
+be, and I focused on being president of the United States and I wasn't, my life would have 
+been a failure. But if I focus on what I wanted to do – I want to help people, I want to be a 
+community organizer – then I don't need to be president.
+I think so many entrepreneurs focus on what they want to be. "I want to be a giant tech 
+founder. I want to run a billion-dollar company. I want to do this. I want to do that." Instead 
+Invest Like the Best - AI Founder Mode
+Page 16 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 17 ---
+of focusing on, "What do I want to make."
+And then suddenly, there's no way to fail if you're making what you love.
+Patrick
+It's an incredible set of ideas. I'm curious what most fell away in your life in this recent period as 
+a result of this shift in mindset? What do you do less of that you used to do a lot of when you 
+stopped chasing adulation?
+Brian
+Mostly ruminating.
+Patrick
+You ruminate less?
+Brian
+Yeah. Just less worrying about people's opinions of me.
+By the way, somebody kept saying, there's something mildly narcissistic about worrying 
+about everyone's opinions as if they're all thinking about you. The reality is, even people 
+watching this – I'm going to be self-conscious, except for a moment they're going to think 
+about me, but then they're going to be mostly thinking about themselves, and that's okay.
+And all of us are thinking, everyone's thinking about us. And they're thinking about 
+themselves, or the people in their life. They're not thinking about some guy on a podcast 
+except for maybe an hour, and then it's over. Letting go of what people think about you, 
+because that's a prison. Suddenly you're making things for approval, and then you lose your 
+courage.
+That's the main thing. It's just the mental energy. But I really try to do things that are 
+meaningful. Meaningful things are really two buckets. It's making, it's spending time with 
+people I care about. Those are the two things.
+Why Founder Mode Leaves a Lasting Legacy
+Patrick
+There are two very different ideas I'm curious for you to react to. The first was made famous by 
+Warren Buffett, who said you want to buy, as an investor, businesses that a ham sandwich could 
+run, because eventually one will. Not to pick on anyone, but think about the card payment 
+processors like Visa or MasterCard – just extremely elegant business models. Actually, network-
+effect businesses like Airbnb tend to be in this category.
+And then you've got this opposite end of the spectrum which is, one of my favorite early-stage 
+investors said, he tells every founder that they should think about the company as a platform or 
+a vehicle for their own personal growth. And their ability to grow will set the ceiling for the 
+company.
+These are sort of opposite ideas. And we've been talking a lot more about leadership in this 
+second bucket. I'm curious how you think about whether or not you'd care if eventually a ham 
+sandwich ran Airbnb, like the business model would be so perfected that it wouldn't matter in 
+Invest Like the Best - AI Founder Mode
+Page 17 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 18 ---
+the Warren Buffett sense.
+And just like in general, how you think about if that's true, that your ceiling is the company's 
+ceiling as its leader.
+Brian
+I think they're both true. Let me try to square those with one example. I agree with both 
+sentiments. Okay, here's an example. Walt Disney.
+People watching, I want them to try to name a Paramount Pictures film. I want you to name 
+a Warner Brothers film. Maybe you'll think of Batman. I want you to name a Universal 
+Pictures film. I want you to name something from the MGM library. Pretty hard, right?
+I bet you can name a lot of Disney films, and probably Pixar during their golden age. There's 
+a big difference between those two. One is that Disney was very founder led, and that 
+Disney was all about a personal expression of one man.
+The irony is the longer a company is run by founders in the founder mode, the more I think it 
+can let go and anyone can run it. I think Disney – not to take away from the CEO of Disney – 
+this new guy Josh is really great. I've met him, he's great, and I think they've had a lot of 
+good CEOs.
+But I generally think the CEO of Disney has the bases loaded. You've got this incredible 
+theme park that people are going to visit no matter how well it's run. It's like a city – as many 
+people visit Disneyland every year as San Francisco. It's crazy.
+They've got this incredible IP. It's not that it's an easy job, but Walt left so much. I remember 
+I was speaking to the former CFO of Disney once. This was like 10 years ago. And he said, 
+Disney hasn't really done anything new since Walt died. Walt died in 1966. Since 1966, we 
+still make feature and animated films, TV and magic kingdoms. And of course, yeah, they do 
+new things, but fundamentally that's the same playbook.
+So I do think that that's an example where the founder reinventing the company and their 
+expression created such a reservoir of IP, of momentum. He died 50 years ago. 50 years 
+later, Walt Disney's spirit seems very omnipresent. Whereas Louis B. Mayer, I don't know if 
+most people can tell you which studio he was. See what I'm saying? There's a huge 
+difference.
+So I generally think this is a paradox. The ham sandwich, you have a business so good 
+anybody can run it because sooner or later they will. The best businesses are ones that 
+founders run and they reinvent, and they create so much equity in such a great moat, that 
+then when they hand it off, they will endure and grow after them.
+I think Apple is very similar. They've had not had to invent new products for the most part. 
+They're still running the iPhone. I mean, what a gift Steve left them. They were a few 
+hundred-billion-dollar company when he died. They're a multi-trillion dollar company now.
+I think the one caveat is I think tech companies are different. Warren Buffett generally didn't 
+invest in tech companies, with the exception of Apple. Coca-Cola was a big investment of 
+his, or like See's Candies. These are things that don't get disrupted. I think technology is a 
+synonym for change. If we're in the change industry, you kind of need to be more in founder 
+mode more time.
+But I think that's how I square it. The company is the upper bound of the founder's potential. 
+Invest Like the Best - AI Founder Mode
+Page 18 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 19 ---
+The longer you're in founder mode, the more it will endure. I remember one founder told me, 
+I want this company to last a hundred years, so therefore I can't be in all the details. And so 
+therefore I need to empower people.
+And I remember saying, if you want this to be around for a hundred years, you want to 
+control it as long as possible, and keep it in founder mode as long as possible. Like Disney. I 
+think that's counterintuitive. And I think people say, oh, but the company is gonna get very 
+dependent on you. Well, yeah, but the alternative is you're going to have so institutionalized 
+this magic it can endure after you.
+Changing the Atomic Unit of Airbnb
+Patrick
+Edwin Land, the founder of Polaroid, was very famous for using Ansel Adams as his ultimate 
+tester of his equipment. And so he cared about – the most important, maybe best photographer 
+of all time – what he thought of his device.
+It comes to mind when you talk about Disney, because I have this visual of Walt just continuing 
+to drill down to some sort of bedrock or something. And that's the mission that you're on as a 
+founder, it's like bedrock.
+What is that for you from this point forward? As you keep drilling, what do you think you're still 
+after? Where is there still room for your ceiling to raise so that the business's can?
+Brian
+A few things come to mind. When people think of Airbnb, if you close your eyes and say, I 
+want you to think of a picture of Airbnb, you probably think of a house. We're a noun and a 
+verb like Kleenex, which is amazing and not amazing. It's amazing in that we're kind of the 
+category leader. It's also tough because when you're Kleenex and you want to sell shampoo, 
+they're like, wait a second, I'm not putting Kleenex on my head. So it's a double edged 
+sword, our brand.
+The bedrock for me is, how do I change the atomic unit of Airbnb from a home to a person? 
+I do not want Airbnb to be about homes. I want it to be about people. And I want the people 
+to be the atomic unit. And on Airbnb, you get a home, you get an experience, you get a 
+service, eventually a flight.  Imagine a person in the center with a ring with like 50 things 
+around, these are the things you can get. That is the thing. The bedrock of Airbnb is going to 
+be identity, profile, the person's preferences.
+I want to develop the most authenticated identity on the internet. Proof of personhood is 
+going to be really, really important in the age of AI – artificial. I want to develop the most 
+robust profile on the internet. I mean, it used to be Facebook. They've kind of abandoned 
+that strategy. I want to build one of the richest preference libraries of you as a person, 
+because that would be useful to have.
+I want to build a social graph, but in the real world. And I want to eventually have a 
+membership program where you get all these different benefits. So the bedrock is the 
+person. I want to basically figure out how we can launch, like Amazon – Amazon went from 
+books to like a hundred things. I don't want us to just have homes. I want us to have a 
+hundred things. So we need to develop this industrialized machine of understanding, what 
+are the atomic units or the primitives that are consistent across all these different 
+businesses?
+Invest Like the Best - AI Founder Mode
+Page 19 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 20 ---
+And then the last one is AI. We have a bit of the innovator's dilemma. Plus or minus a 
+hundred billion dollars goes through our app. I have all these visions that are, totally change 
+it. But you're a public company, you know, and you're like giving guidance. And the 
+difference like missing and hitting earnings is you really, But it's not just being public 
+company, people's livelihood depends on Airbnb. If we mess with something, somebody 
+could go from making a living to not making a living.
+So you've got to be very careful. That is not an environment for mass innovation, when 
+you're being really careful. So I'm also exploring little sandboxes, maybe almost like a 
+separate app. What are radically different Airbnbs? What's after Airbnb? Airbnc. What's 
+that? What's the next?
+So those are the three things I'm thinking about. Number one, how do we take the atomic 
+unit from a home to a person? Number two, how do we basically industrialize what Airbnb 
+offers, to do 50 things, not three things. And then how do we like disrupt ourselves before 
+someone else does with AI, without screwing over our investors and our hosts who depend 
+on us. And so those are the kind of things I'm doing.
+Maybe the last thing I'm thinking – just as a CEO, I think I've reached a certain level of 
+mastery. I've reached the mastery of product-market fit, hyper growth, profitability. I'm 
+beginning level four. Level four is reinvent yourself, product extension. I think there's 
+something potentially even beyond that in the age of AI, which is like – one of my strengths 
+is all my experience. And that's also my weakness now. I'm 44 – I'm not old, but I'm not 
+young. I'm not AI native in the same way a 22 year old is.
+Here's a bad example. When I started Airbnb, I was 25, 26, and we were competing against 
+Expedia. They were on Outlook and we used Google Docs. And we were iPhone. It all seems 
+anachronistic now, but back then that was innovative. And we were on the coolest new 
+tools, and we just moved faster.
+And so also just staying young. Pablo Picasso, another quote, he said the older you get, the 
+stronger the wind gets. And it's always in your face. You've got to stay light on your feet. 
+You got to stay young. You got to keep reinventing yourself. You got to have curiosity.
+And so I don't want to become like this old school person in their groove. I've got to reinvent 
+myself.
+Lessons on Endurance & Discipline
+Patrick
+One of the things that as I've been building stuff myself – really for the first time – I'm not an 
+engineer. I used to build stuff, but I'd tell people and the feedback loop was like painfully slow 
+and lossy. Now it's like five to fifteen minutes and pretty high fidelity. And soon it'll be five 
+seconds and perfect fidelity.
+I've always loved Bret Victor's idea of wanting the input and the output being as linked as 
+possible. And we're getting to that stage. The anxiety I have having this experience is that it 
+feels like nothing will last.
+Historically there's been these ways to have enduring moats, people would always call them. 
+You have 200 million people that you know a lot about already. You've got hundreds of millions 
+of reviews, then lots of information on places. You have these embedded things that, I can't just 
+get that from you.
+Invest Like the Best - AI Founder Mode
+Page 20 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 21 ---
+But it just seems as I build this stuff, like, oh, it's going to be really hard to have something 
+enduring and lasting. Do you share that anxiety? How does that make you feel, that as the 
+frictions fall, it also feels like the pot of gold at the end of the rainbow is disappearing into the 
+distance or something?
+Brian
+Here's an analogy. Take a fashion brand like Hermès, I think the most valuable single fashion 
+brand in the world. The Birkin bag and the Kelly bag, it's like they have a new product every 
+decade or something. They're these really multi-decade old things and they appreciate and 
+they resell. And then you've got Zara, fast fashion.
+And I feel like we all want to make these things that endure, but we're living the hyper fast 
+fashion of software. If you look at software from 10 years ago, no matter how great it was at 
+the time, it looks really old and dated. You look at hardware from 10 years ago, it looks pretty 
+decent. You look at interior design, it looks pretty good.
+Patrick
+Or better.
+Brian
+You look at buildings, and after a certain period of time, they've got this patina and they're 
+wonderful. You go to Paris and old endures. Environments and physical worlds have got 
+huge endurance, hardware and physical things have medium endurance. Software is 
+extremely ephemeral. Opinions are like that, but some ideas permeate.
+This is something that I'm, that I'm, I'm wrestling with myself because I want to make things 
+that endure. I don't know how I've reconciled it except to say this. I obsess over our app, 
+Airbnb's app, its design, its interface. And yet no matter how great it is, 10 years from now, 
+I'm going to look at it and think it looks like crap. Because I look at the interface from 10 
+years ago and think it looks like crap no matter how good it was. Dated software never looks 
+good, even if it was good back then.
+So then you've got to ask, what endures? I do think there are things that endure. Airbnb the 
+community endures. I started realizing the software won't endure, and the network effect 
+will decently endure, but the ideas of Airbnb – its principles, its mission, the organization, 
+the company, the brand, the identity, the logo, the voice, the community, what it stands for. 
+Those things will endure.
+Most importantly, the community. I realized, at some point I told the company, we're not 
+building an app. We're not building a service. We're building a community. And that's the 
+only thing that will last. I don't think there will be apps in the future. I think there'll be agents. 
+So if we're attached to apps, I don't think there will be apps. So we'd better let go of that.
+Patrick
+So many of the themes that we've talked about is this steady progress and learning through 
+time applied in service of others. What did bodybuilding when you were young teach you about 
+steady progress over time?
+Brian
+Weirdly, bodybuilding taught me so much that I could apply to Silicon Valley. It taught me 
+two important principles. My dad was really into ice hockey, wanted me to be an ice hockey 
+Invest Like the Best - AI Founder Mode
+Page 21 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 22 ---
+player. Unfortunately, I was very skinny. I hit puberty really late, and I went to a sports 
+Academy for hockey.
+When I was 13, I thought I could be a really good hockey player, but by the time I was 14 – I 
+didn't hit puberty till I was like 15 or 16, and that's a death sentence in hockey. Because 
+suddenly, I went from like first or second line to third or fourth line. I went from thinking I'd 
+be a division one athlete to a division three athlete, and I'm like, okay, it's not really going to 
+work out for me.
+And so I started weightlifting. I was 135 pounds, and I told my friends, I'm going to be one of 
+the top bodybuilders in the country by the time I'm 19. And they thought I was out of my 
+mind. I ended up, by 19, competing at the national level. I competed at teenage nationals.
+The first lesson I learned from bodybuilding was, if you can change your body, you can 
+change your life. It was actually the most fundamental thing to change. Everyone wants to 
+change things around them, but what if you changed you first physically? And I even think, 
+if you could start somewhere – a lot of people say change your thoughts. I would change 
+your body first. Change your physical biology. If you can change your body, you can change 
+your life.
+It was the ultimate expression of empowerment. Okay, now I changed my body, what else 
+can I change? It's a metaphor for eventually you can design the world around you. I can 
+change my body, I can change my environment. Eventually I can change the world. It's like, 
+you just go inside-out.
+But the other thing it taught me, which might be even more helpful, is that you can't get in 
+shape in one day. And if you go to the gym and work out for 20 hours, you're not going to 
+get in better shape. In fact, you're going to overtrain. And the way you get stronger is 
+through an adaptation from progressive overload. You basically stress the body – the body 
+doesn't get stronger during exercise, it actually breaks the muscles down. And it's an 
+adaptive response, like an immune system, it gets stronger. You just keep doing it. The basic 
+idea is that you can't get in shape in one day, and it's about 1% better every single day. And 
+if you compound 1% a day, you can actually have massive gains.
+And so it's really about discipline. And it's also very analytical. Bodybuilding is this wonderful 
+thing where it's judged. It's a subjective sport that you judge visually, but you measure it 
+scientifically. You weigh your food, you have to put yourself in the right caloric deficit. You 
+have to write down your training. You have to write down your weights. It's extremely 
+analytical.
+It taught me to be very analytical, metrics driven, and that it's really about discipline and 
+consistency. And I think that's important because I think a lot of founders just give up too 
+early. It's about discipline. And it's about – if you train for a month, you take a month off, 
+you're starting over. And that's the key. You never quit. You just keep going.
+How to Hire
+Patrick
+One of the nice things about it is the visual feedback. It's judged visually, you can literally see it. 
+You can look in the mirror. Other people can look at you and say you've been working out.
+Probably some of the skills that you would want to apply the same progressive overload thing to 
+Invest Like the Best - AI Founder Mode
+Page 22 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 23 ---
+as a leader are very invisible. How do you figure out the objective function? How do you apply 
+that same thing to something else that other people can't see?
+Brian
+I've stopped trying to focus on how good of a company Airbnb is and I take it to projects. 
+So I'll give you one example of a project I focus on. One is I want to build the best team 
+possible. Twice a year we do this like giant thing we call roadmap review and there's the top 
+hundred people in the room and I see the quality of people in the room.
+And we did one in the last two days. And then one of my most important jobs – the most 
+important job I do at Airbnb is hiring. That's a whole separate topic.
+And the visual feedback is, every twice a year I get the top hundred people in the room and I 
+can see the quality of the people in the conversation. So in other words, there's many 
+metrics that you use and I obsess over it. Maybe it's the app and I just look at the design of 
+the app.
+Maybe it's how well the company operates and I look at decision-making. So I try to break 
+the problem down to something that's observable, that I can observe either measure with 
+data or even subjectively look at and observe. So it's always about breaking the problem 
+down to something that's observable and measurable.
+By the way, just on this, because this is a really important point. Basically as a leader, you 
+can choose if you want to spend time hiring or managing. One or the other. The better the 
+people, the less they need to be managed. The more time you spend on recruiting, the less 
+time you have to spend on management. It's one-to-one.
+I remember when I was starting Airbnb, Sam Altman – who obviously everyone knows now 
+from OpenAI – I was like one of the first Sequoia-funded companies. Before me were two 
+people that had ever been funded by Sequoia from Y Combinator. Drew Houston from 
+Dropbox. But the first one was Sam Altman and his company called Looped. It was like a 
+kind of like a way to see your friends on a phone before the iPhone.
+I remember him telling me – I was like 27 or 28, Sequoia had just funded us, $600,000 at a 
+$3 million post-money valuation. Highest valuation in Y Combinator, now the average 
+valuation is 30 million. And he said, you're gonna spend 50% of your time on hiring. I never 
+did, by the way. It was my death blow, not spending more time on hiring. The less time I 
+spent on hiring, the more time I spent managing. And I started learning my number one job 
+was hiring.
+Every day I wake up, the first person I call is my recruiter. I think people should think about 
+their first employee being a recruiter, not an engineer. They are the most important person, 
+because they are the ones that get you every other person. I mean, a company is as good as 
+its people. And the difference between the good companies and the great companies are 
+the people. And I think AI kind of makes that clear now, that it's all about the people. But I 
+obsess. I obsess over recruiting. I spend hours a day. And I don't just recruit executives, I 
+recruit two, three layers deep.
+Here's how you hire good people. Do not do searches, generally.  Do not do searches, 
+generally. What you want to do is build pipelines. So here's the mistake people make when 
+they hire. They go, "I need to hire a blank." So they do a search, and they hire a search firm. 
+And the search firm scans, they give you 50 profiles. You cull it down to ten people, you 
+contact ten, and you pick the best one, who you hire. And a year later you realize if they're 
+good or bad. And if they're bad, uh oh, they've already hired their own team. That is the 
+Invest Like the Best - AI Founder Mode
+Page 23 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 24 ---
+wrong way to do it.
+So the best way to do it is pipeline recruiting. You're constantly recruiting, you're constantly 
+meeting people. So this is what you do. Try to map out all the best people in the Valley. So 
+let's say I need to hire really good engineers. I don't do searches. I just informationally meet 
+the best engineers in the world. Every meeting, the job is to get the next meeting, meet 
+someone else.
+So if I were to meet you and I'd say hey, who are the best people you know? Can you 
+introduce me to two or three people? So what you're doing is you're constantly meeting 
+people, in advance of searches. And you're just building your pipeline, you just need to 
+know lots of talent. And all of it is referral based.
+The two ways to find out if people are good – I mean, one way is you're just good at 
+assessing talent. But the two best ways is to start with the results and work backwards to 
+the people. So a lot of people say like, oh, I want a really good marketer. I'm going to go to 
+Nike. They do really good marketing. No no, don't do that. Find an ad you like and figure out 
+who made that ad. Start with the results. Work backwards to people. Don't start with the 
+resume.
+The other thing to do is just keep asking people to build your Rolodex. And so I'm constantly 
+building a Rolodex. And the moment I find somebody that's really good, I ask them who all 
+the best people they know are. And I basically build these little mafias. Every company's got 
+a little mafia of talent. So Uber's got an Ops mafia. Apple's got a design mafia. And then 
+build these little ecosystems and they tell you who the other good people are, and you're 
+constantly finding more people, more people.
+And what I do is I am the co-hiring manager for the top 200 people in the company. This is 
+very radical. A lot of CEOs think it's their job to hire their executive team, and their 
+executive team hires their team. I think that is fatal. I mean, theoretically, yes. Theoretically, 
+you should live in a world where you have such good people, they can all hire their own 
+people.
+Most entrepreneurs, if they have ten executives, would be lucky if two or three are able to 
+do that without any support or help. In other words, you always want to be like marrying up, 
+hiring people of the future. I sometimes used to say, my executives should hire people so 
+good, they would never work for them without my help. In other words, it should be like 
+we're reaching. If you can hire them without my help, we're not reaching far enough. You 
+want to hire the very best person you can.
+So I'm constantly meeting people, constantly interviewing. The first and last call I make 
+every day is the recruiting team. Still. I probably spend two, three hours a day on it. Every 
+day, every year I spend more time on recruiting than less.
+By the way, in the 2000s I didn't. I thought it was all about having a good idea, having a 
+recruiting machine, managing people. The great thing is I don't manage this much anymore. 
+The more time you spend recruiting, the less time you spend on management because the 
+really good people just are self-managing. This is amazing. And if you have to manage 
+people, then maybe you should think about upgrading the talent.
+The Motivation of an Artist
+Patrick
+Invest Like the Best - AI Founder Mode
+Page 24 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 25 ---
+You said before that founders are born, you think, and CEOs can be more shaped?
+Brian
+For the most part. And maybe the caveat to that is just like, maybe founders aren't born, but 
+we spend our whole life tinkering and building. But you can't simulate being a CEO.
+Patrick
+I was going to ask whether or not you think they're activated in some way – maybe there's the 
+raw material, but then some event happens. Shyam from Palantir would call this the Bruce 
+Banner gamma rays thing or something. What have you learned about activating talent?
+Brian
+I think the activation is giving someone a challenge. Our founding story is we couldn't afford 
+to pay rent. But of course, I have 50 stories before that, of challenges I had. It's just Airbnb, 
+that story activated something on a scale I'd never done before. But it wasn't the first thing I 
+made. I was making things my whole life.
+I think the way to activate somebody is to give them a problem or opportunity and see if 
+they can do it. I think the people that have a high level of agency are going to do it. I don't 
+know how to teach motivation. I don't know if it can be taught, by the way. I don't know if 
+you can teach it. I think you can motivate people, but I don't think you can make a person 
+who's not motivated, motivated.
+But I think all entrepreneurs have the trait that they're self-motivated. And so it's really 
+about giving them a challenge and then it's up to them to step in and activate.
+Patrick
+Having plugged the leaky bucket of motivation, of adulation – what's your motivation now as 
+you attack this next chapter?
+Brian
+Most of my heroes are artists. I'll pick four people. Two I've mentioned repeatedly. Leonardo 
+da Vinci, Vincent Van Gogh, Walt Disney, Steve Jobs.
+There's many things they had in common, but what is something they all had in common? 
+The last day of their life, or the last week of their life, they were working. Leonardo da Vinci 
+carried the Mona Lisa with him until he died. And he definitely didn't paint the Mona Lisa for 
+adulation because he never showed it to anyone.
+Vincent Van Gogh sold one painting in his life. He died an obscure artist – in the cornfield, 
+maybe shot, maybe not, unclear what happened. But did it because he loved it.
+Walt Disney, last day of his life, he was laying in a hospital bed. His brother Roy was like 
+rubbing his cold feet. Dying of lung cancer, looking at the ceiling tiles – which were a grid – 
+imagining Disneyworld. Steve Jobs, Hiroki said the last couple of weeks of his life, he 
+showed him marketing. He was still looking at products.
+You know, some people can look at that and their interpretation is, oh, that's sad that they 
+weren't spending time with family. By the way, I'm sure those that had families – Vincent 
+Van Gogh and Leonardo da Vinci didn't have families. My understanding is Steve and Walt 
+spent time with their family at the end of their life. But I don't see that as a sad story they're 
+Invest Like the Best - AI Founder Mode
+Page 25 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 26 ---
+working in the end. Cause I think they did what they loved.
+You know, the great artists in history did what they love. My motivation is the motivation of 
+an artist. My motivation is to create something great. That is my motivation. I would like to 
+be successful. I want our shareholders to get a return. I would like employees to feel that 
+they're at a great company. I would love to make a huge impact in the world, but mostly I 
+just want to make something.
+I feel like I'm a designer more than I am a CEO. And I might be afforded one of the biggest 
+canvases of any designer in human history, because usually designers are just not given this 
+many resources. It's almost like a glitch in a system, it was almost accidental. Some airbeds 
+allowed me to crack this glitch and get all these resources I wasn't supposed to get.
+But I'm not letting go. And so my motivation is that of an artist. I just want to make 
+incredible things.
+Patrick
+It's a beautiful, almost closing thought, given the tools now at our disposal that everyone can do 
+that if they want, and we should encourage them to do so.
+Brian
+All children are born artists. The problems is remaining one as you grow up. AI is the 
+opportunity for all of us to become artists and scientists and creators. We don't have to be 
+consumers anymore. We can be creators. True creators.
+And when we hear the word creator, you think social media performer. That's one way to 
+create, you can perform. The problem is I think, creator has meant performance. Now 
+creator can be create, make. Everyone can make now. It's amazing.
+Brian's Kindest Thing
+Patrick
+The last question I ask everyone is the same. What is the kindest thing that anyone's ever done 
+for you?
+Brian
+The biggest gift anyone's given me is believe in me. And I think the biggest gift you can give 
+somebody, or one of the biggest gifts is believe in you.
+A couple of examples. When I was 16 years old, I transferred to a public high school. I was 
+really into art, I was a pretty good artist. I didn't know how good I was. And I had a teacher 
+named Miss Williams. She believed in me, and I remember telling her telling my parents, he's 
+going to be a famous artist.
+I never became a famous artist, but it gave me confidence that I was actually good at 
+something, because I wasn't that good at hockey. I wish I was, and I wish I could make my 
+dad proud of ice hockey. I just didn't get very far. And suddenly that belief set me on a path. 
+In that moment I said, I'm going to go to art school. And that moment I realized, I can decide 
+to be happy the rest of my life.
+I came to Silicon Valley. I met Michael Seibel and the guys at Justin.tv, and they believed in 
+Invest Like the Best - AI Founder Mode
+Page 26 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
+
+
+--- PAGE 27 ---
+me. They were early YC people. Paul Graham made an exception to let me in early at Y 
+Combinator. He believed in me. I wasn't an engineer, and he almost never funded non-
+engineers. He thought the idea was not a good idea, actually. He said, people are actually 
+doing this? I go, yes. He goes, what's wrong with them? But he believed in me.
+My investors – I can go down the list of investors, they believed in me. Joe and Nate – I had 
+no business being a CEO. Joe somehow believed in me. I wouldn't be here if it wasn't for the 
+generosity of people believing in me and in helping me. But I think the greatest gift I can 
+give back is believing in others and help them, and not pull the ladder up behind me, but to 
+really show them.
+I had the great privilege to eventually join the Giving Pledge. You have to write a letter. I 
+remember my letter was, if you could ask my high school teachers who would join the 
+Giving Pledge, they wouldn't have guessed me. The basic idea in my life philosophy is we all 
+have unknown potential. I think we have these stories in our own head about what we're 
+capable of.
+To go back to John Wooden, somebody once asked him – what's the secret to success? 
+And he said, I only ask my players to do their very best. The person goes, oh wow, that 
+seems weird. That sounds like what a parent says to the kid who loses all the time. He goes, 
+here's the catch. I saw potential in people they didn't see in themselves.
+And that's my management philosophy. When I tell somebody it's not good enough, I'm not 
+saying you're not good enough. I'm saying I see potential in you that you don't see in 
+yourself. That is the most motivating thing you can do. To say, I believe in you and I believe 
+you can do even more.
+And people will climb a mountain for that type of thing. And maybe the way to finally end 
+this whole conversation, is the most important person ever that you can believe in is 
+yourself. And I think a lot of us that are entrepreneurs, we're driven by insecurity.
+We're driven by some hole. Not all of us, but a lot of us. Something in our childhood, 
+something – a lot of us were not the coolest kids or whatever. And there's something in us 
+we wanted to prove. And then you get really successful and you still have imposter 
+syndrome.
+And a lot of the path to happiness and salvation is just the path of like learning to believe in 
+yourself. For me, I only believed in myself long after other people believed in me. And now 
+my gift is to try to give it to others.
+Patrick
+Beautiful place to close. Thanks man.
+Brian
+Thank you very much.
+Invest Like the Best - AI Founder Mode
+Page 27 of 27. © Copyright Colossus, LLC. All rights reserved.
+Colossus, LLC.
